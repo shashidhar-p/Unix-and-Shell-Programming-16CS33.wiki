@@ -1,0 +1,13 @@
+Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+
+# Name
+ntfscmp - compare two NTFS filesystems and tell the differences
+
+# Description
+The ntfscmp program makes a comparison between two NTFS filesystems from all aspects and reports all variances it finds. The filesystems can be on block devices or images files. Ntfscmp can be used for volume verification however its primary purpose was to be an efficient development tool, used to quickly locate, identify and check the correctness of the metadata changes made to NTFS. 
+
+# Options
++ -P, --no-progress-bar 
+Don't show progress bars. 
++ -v, --verbose 
+More informational output
