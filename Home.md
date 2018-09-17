@@ -1,4 +1,3 @@
-Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
 # Name
 ntfscmp - compare two NTFS filesystems and tell the differences
@@ -11,3 +10,5 @@ The ntfscmp program makes a comparison between two NTFS filesystems from all asp
 Don't show progress bars. 
 + -v, --verbose 
 More informational output
+
+![](https://github.com/shashidhar-p/Unix-and-Shell-Programming-16CS33/blob/master/Screenshot%20from%202018-09-17%2018-00-13.png)
