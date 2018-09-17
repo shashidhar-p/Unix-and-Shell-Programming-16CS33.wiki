@@ -11,4 +11,7 @@ Don't show progress bars.
 + -v, --verbose 
 More informational output
 
+#Explanation
+ntfscmp command compares two file systems.Using the option P displays the comparison result without the progress bar and using v option displays the comparison result with more information.
+
 ![](https://github.com/shashidhar-p/Unix-and-Shell-Programming-16CS33/blob/master/Screenshot%20from%202018-09-17%2018-00-13.png)
